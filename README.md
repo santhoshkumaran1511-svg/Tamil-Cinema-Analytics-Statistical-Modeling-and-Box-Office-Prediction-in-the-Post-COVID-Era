@@ -1,0 +1,2 @@
+# Tamil-Cinema-Analytics-Statistical-Modeling-and-Box-Office-Prediction-in-the-Post-COVID-Era
+Tamil Cinema Analytics is an applied statistics project that examines the economic performance of Kollywood in the post-COVID era. The project integrates descriptive statistics, correlation analysis, regression modeling, machine learning and boxoffice forecasting to identify key factors influencing movie success and predict future revenue outcomes.
